@@ -1,0 +1,26 @@
+# Datasets, weights and training logs
+dataset/
+data_root/
+weights/
+runs/
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local settings
+.claude/
+.DS_Store
+dataset_root/
+class_indices.json
+training_log.txt
+*.log
+
+# Editors and environments
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.env
+venv/
+.venv/
